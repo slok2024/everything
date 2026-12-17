@@ -7,3 +7,5 @@ Everything 项目致力于从零开始重建全世界的软件，并将其全部
 <img width="1920" height="946" alt="image" src="https://github.com/user-attachments/assets/fb04e4a2-43ac-40c1-9ae1-69f6577714aa" />
 
 <img width="1920" height="939" alt="image" src="https://github.com/user-attachments/assets/14367bea-726d-4067-86f6-4949b1ed6eae" />
+
+<img width="1920" height="935" alt="image" src="https://github.com/user-attachments/assets/1be35477-a9e1-44d0-bd0c-473eac65bcc2" />
